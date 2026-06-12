@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Background squircle gradient mimicking the web/app background styling -->
+    <path
+        android:pathData="M0,0h320v180H0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="90"
+                android:gradientRadius="200"
+                android:type="radial">
+                <item
+                    android:color="#0D131F"
+                    android:offset="0.0" />
+                <item
+                    android:color="#060910"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Logo graphics container group scaled and centered on the 320x180 canvas -->
+    <!-- Original viewport size of the logo paths is 512x512. -->
+    <!-- Scaled down by 0.28: 512 * 0.28 = 143.36 dp. -->
+    <!-- Centered: translateX = (320 - 143.36) / 2 = 88.32. translateY = (180 - 143.36) / 2 = 18.32. -->
+    <group
+        android:translateX="88"
+        android:translateY="18"
+        android:scaleX="0.28"
+        android:scaleY="0.28">
+
+        <!-- Logo Inner elements with translate offset (+10) matching launcher icon -->
+        <group
+            android:translateX="10">
+
+            <!-- Decorative dashes -->
+            <group
+                android:alpha="0.9">
+                <!-- Cyan dashes -->
+                <path
+                    android:fillColor="#00E5FF"
+                    android:fillAlpha="0.18"
+                    android:pathData="M 32,248 a 8,8 0 0,1 8,8 a 8,8 0 0,1 -8,8 a 8,8 0 0,1 -8,-8 a 8,8 0 0,1 8,-8 z" />
+                <path
+                    android:fillColor="#00E5FF"
+                    android:fillAlpha="0.4"
+                    android:pathData="M 60,248 h 16 a 8,8 0 0,1 8,8 a 8,8 0 0,1 -8,8 h -16 a 8,8 0 0,1 -8,-8 a 8,8 0 0,1 8,-8 z" />
+                <path
+                    android:fillColor="#00E5FF"
+                    android:fillAlpha="0.85"
+                    android:pathData="M 104,248 h 8 a 8,8 0 0,1 8,8 a 8,8 0 0,1 -8,8 h -8 a 8,8 0 0,1 -8,-8 a 8,8 0 0,1 8,-8 z" />
+                <path
+                    android:fillColor="#00E5FF"
+                    android:fillAlpha="0.25"
+                    android:pathData="M 63,210 h 10 a 5,5 0 0,1 5,5 a 5,5 0 0,1 -5,5 h -10 a 5,5 0 0,1 -5,-5 a 5,5 0 0,1 5,-5 z" />
+                <path
+                    android:fillColor="#00E5FF"
+                    android:fillAlpha="0.25"
+                    android:pathData="M 63,292 h 10 a 5,5 0 0,1 5,5 a 5,5 0 0,1 -5,5 h -10 a 5,5 0 0,1 -5,-5 a 5,5 0 0,1 5,-5 z" />
+                <!-- Blue dashes -->
+                <path
+                    android:fillColor="#0066FF"
+                    android:fillAlpha="0.85"
+                    android:pathData="M 380,248 h 40 a 8,8 0 0,1 8,8 a 8,8 0 0,1 -8,8 h -40 a 8,8 0 0,1 -8,-8 a 8,8 0 0,1 8,-8 z" />
+                <path
+                    android:fillColor="#0066FF"
+                    android:fillAlpha="0.4"
+                    android:pathData="M 448,248 h 14 a 8,8 0 0,1 8,8 a 8,8 0 0,1 -8,8 h -14 a 8,8 0 0,1 -8,-8 a 8,8 0 0,1 8,-8 z" />
+                <path
+                    android:fillColor="#0066FF"
+                    android:fillAlpha="0.15"
+                    android:pathData="M 489,248 h 0 a 7,7 0 0,1 7,7 a 7,7 0 0,1 -7,7 h 0 a 7,7 0 0,1 -7,-7 a 7,7 0 0,1 7,-7 z" />
+            </group>
+
+            <!-- Central play button -->
+            <path
+                android:pathData="M156,130 C206,165 276,210 336,256 C276,302 206,347 156,382 Q226,256 156,130 Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:startX="120"
+                        android:startY="130"
+                        android:endX="350"
+                        android:endY="380"
+                        android:type="linear">
+                        <item
+                            android:color="#38E5FF"
+                            android:offset="0.0" />
+                        <item
+                            android:color="#00A2FF"
+                            android:offset="0.6" />
+                        <item
+                            android:color="#0052FF"
+                            android:offset="1.0" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+
+            <!-- White semi-transparent overlay inside play button -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:fillAlpha="0.18"
+                android:pathData="M166,146 C211,178 274,218 324,256 C274,294 211,334 166,366 Q228,256 166,146 Z" />
+        </group>
+    </group>
+</vector>
