@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="100dp"
         android:layout_gravity="top"
-        android:background="@drawable/player_top_scrim"
+        android:background="#00000000"
         android:orientation="horizontal"
         android:gravity="center_vertical"
         android:paddingStart="48dp"
