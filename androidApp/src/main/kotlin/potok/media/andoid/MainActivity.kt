@@ -322,6 +322,6 @@ class MainActivity : Activity() {
 
     companion object {
         // Local test build (vite preview). Switch to "https://potok.rip" for production.
-        const val FRONTEND_URL = "http://localhost:4173/"
+        const val FRONTEND_URL = "http://192.168.1.175:4173/"
     }
 }
